@@ -1,0 +1,41 @@
+benchmark_id,job_id,resume_name,label,rationale
+1,0,Brahma-Resume (BA),1,Resume explicitly mentions data analyst and aligns with analyst workflow.
+2,0,Shaker Resume,1,Resume contains business and data analysis responsibilities.
+3,0,Anudeep N_Sr Java Developer,0,Java developer resume is not a data analyst profile.
+4,0,Jimi_Desai_PM,0,Project manager profile does not fit analyst role.
+5,1,manish_singh_resume,1,Resume references analytics data mining and analyst work.
+6,1,Mohammad Resume,1,Business systems analyst profile with reporting and process analysis exposure.
+7,1,CHETAN_Sr Java Developer,0,Java development profile mismatched with reporting analyst role.
+8,1,Ashok Jayakumar - PM,0,Project management profile is not a reporting analyst match.
+9,2,Brahma-Resume (BA),1,Resume includes analytics with Python and BI-style tooling keywords.
+10,2,Yohan BSA,1,Resume includes data analysis and reporting-related business analysis work.
+11,2,madhuri_java,0,Java developer profile is not aligned with Power BI analyst role.
+12,2,Adhi Gopalam - SM,0,Scrum master resume is not a direct data analyst fit.
+13,10,Priyanka Sr BSA Resume,1,Business data analyst role aligns with senior BSA profile.
+14,10,Akhil_Sr BSA,1,Senior BSA profile fits business data analysis responsibilities.
+15,10,Mani_Hadoop,0,Big data engineering profile is not a business data analyst role.
+16,10,Bapuji Hadoop developer,0,Hadoop developer profile is not a business data analyst fit.
+17,17,Brahma-Resume (BA),1,Resume mentions Power BI and analytics experience relevant to role.
+18,17,Yohan BSA,1,Resume contains BI-style analyst keywords and reporting experience.
+19,17,Anudeep N_Sr Java Developer,0,Java developer profile mismatched with PowerBI analyst role.
+20,17,Ashok Jayakumar - PM,0,Project manager profile not suited for PowerBI analyst duties.
+21,23,Mohammad Resume,1,Resume includes BI keywords and analysis-oriented business systems work.
+22,23,Tarun RESUME-BSAT,1,Business systems analyst resume aligns with data intelligence work.
+23,23,CHETAN_Sr Java Developer,0,Java developer profile is not a data intelligence analyst match.
+24,23,Jimi_Desai_PM,0,Project manager profile is not the target analyst role.
+25,30,BA - Abhishek,1,Entry-level business analyst job aligns with BA profile.
+26,30,BA - Navneet,1,BA profile matches entry-level business analyst expectations.
+27,30,HARI_Sr.Java Developer,0,Java developer resume mismatches business analyst job.
+28,30,Bapuji Hadoop developer,0,Hadoop developer profile is not a business analyst fit.
+29,32,Brahma-Resume (BA),1,Resume contains Tableau-like data analyst signals relevant to the job.
+30,32,Yohan BSA,1,Analyst resume with reporting and analytics language fits Tableau analyst role.
+31,32,Ashok Jayakumar - PM,0,Project manager profile mismatched with Tableau data analyst role.
+32,32,Mani_Hadoop,0,Big data engineer is not a Tableau data analyst fit.
+33,33,Brahma-Resume (BA),1,Resume includes BI and analytics experience relevant to Tableau analyst work.
+34,33,Shaker Resume,1,Resume shows reporting and data analysis capabilities aligned with Tableau analyst tasks.
+35,33,Anudeep N_Sr Java Developer,0,Java developer profile is not a Tableau data analyst match.
+36,33,Adhi Gopalam - SM,0,Scrum master profile is not aligned with Tableau analyst duties.
+37,39,Business Analyst_GHyma,1,Insurance-heavy analyst background aligns with insurance data analyst role.
+38,39,Shaker Resume,1,Resume has finance and insurance data analysis context relevant to role.
+39,39,CHETAN_Sr Java Developer,0,Java developer profile mismatched with insurance analyst role.
+40,39,Jimi_Desai_PM,0,Project manager profile is not an insurance data analyst match.
